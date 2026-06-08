@@ -1,0 +1,6 @@
+{
+  "name": "Music",
+  "description": "Modern music streaming app with high-quality streaming and offline playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
